@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header section -->
+    <header>
+        <section class="container-fluid p-0 m-0">
+        <div class="navbar navbar-expand-lg pt-3">
+            <div class="container">
+                <!-- logo -->
+                 <a href="" class="navbar-brand">
+                    <img src="./img/logo-black.png" alt="">
+                 </a>
+                 <!-- mobile and tablet btn -->
+                  <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#myNavigation">
+                    <i class="bi bi-list fs-1 text-black"></i>
+                  </button>
+
+                  <!-- Main Navigation -->
+                   <div class="collapse navbar-collapse" id="myNavigation">
+                     <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a href="./index.html" class="nav-link fw-bold">Home</a></li>
+                        <li class="nav-item"><a href="./about.html" class="nav-link fw-bold">About Us</a></li>
+                        <li class="nav-item dropdown"><button type="button" data-bs-toggle="dropdown" class="nav-link  fw-bold btn dropdown-toggle">Service</button>
+                            <ul class="dropdown-menu">
+                                <li class="nav-item"><a href="./service.html" class="drpdown-item nav-link fw-bold">Service</a></li>
+                                <li class="nav-item"><a href="" class="drpdown-item nav-link fw-bold">Service details</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown"><button type="button" data-bs-toggle="dropdown" class="nav-link fw-bold btn dropdown-toggle">Project</button>
+                            <ul class="dropdown-menu">
+                                <li class="nav-item"><a href="./projects.html" class="drpdown-item nav-link fw-bold">Project</a></li>
+                                <li class="nav-item"><a href="./project-detail.html" class="drpdown-item nav-link fw-bold">Project details</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item fw-bold"><a href="./contact.html" class="nav-link">Contact</a></li>
+                        <li><a href="" class="btn btn-success text-light ms-3">Get Free Quote</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+      </section>
+      
+      <!-- Hero section -->
+
+      <section class="container-fluid p-0 m-0">
+        <div class="hero">
+            <div id="mySlider" class="carousel slide" data-bs-ride="carousel">
+                <!-- indicators -->
+                <div class="carousel-indicators">
+            <button type="button" data-bs-target="#mySlider" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#mySlider" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#mySlider" data-bs-slide-to="2"></button>
+        </div>
+
+                <div class="carousel-inner">
+                    <div class="carousel-item active" id="banner1">
+                        <!-- <img src="./img/slider-1.jpg" alt="" class="w-100 siz d-block"> -->
+                        <div class="carousel-caption d-none d-lg-block banner-content">
+                            <h2 class="display-4 fw-bolder">Solar Energy, The Smart Way To Power Your Home</h2>
+                            <p class="text-light fs-4">Growing our position as an international renewable energy provider through flexible, integrated solar and wind solutions.</p>
+                            <div>
+                                <a href="" class="btn btn-lg btn-success fs-6 m-3 px-5 py-3 banner-btn">Our Service</a>
+                                <a href="" class="btn btn-lg btn-success fs-6 m-3 px-5 py-3 banner-btn">Contact US</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item" id="banner2">
+                        <!-- <img src="./img/slider-2.jpg" alt="" class="w-100 d-block"> -->
+                        <div class="carousel-caption d-none d-lg-block banner-content">
+                            <h2 class="display-4 fw-bolder">Sustainable Solar Energy Solutions For Your Business</h2>
+                            <p class="text-light fs-4">Growing our position as an international renewable energy provider through flexible, integrated solar and wind solutions.</p>
+                            <div>
+                                <a href="" class="btn btn-lg btn-success fs-6 m-3 px-5 py-3 banner-btn">About Us</a>
+                                <a href="" class="btn btn-lg btn-success fs-6 m-3 px-5 py-3 banner-btn">Contact Us</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item" id="banner3">
+                        <!-- <img src="./img/slider-3.jpg" alt="" class="w-100 d-block"> -->
+                        <div class="carousel-caption d-none d-lg-block banner-content">
+                            <h2 class="display-4 fw-bolder">Solar Energy Power Low Maintenance, Save Money</h2>
+                            <p class="text-light fs-4">Growing our position as an international renewable energy provider through flexible, integrated solar and wind solutions.</p>
+                            <div>
+                                <a href="" class="btn btn-lg btn-success fs-6 m-3 px-5 py-3 banner-btn">About Us</a>
+                                <a href="" class="btn btn-lg btn-success fs-6 m-3 px-5 py-3 banner-btn">Our Service</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Controls -->
+                <button type="button" data-bs-target="#mySlider" class="carousel-control-prev" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button type="button" data-bs-target="#mySlider" class="carousel-control-next" data-bs-slide="next">
+                   <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </div>
+      </section>
+    </header>
+    <main>
+
+        <!-- Main section 1 -->
+
+        <section class="container-fluid py-5 p-0 m-0">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 col-md-6 col-lg-4 text-center boxes">
+                        <h2 class="fs-5">Solar Energy Auditing</h2>
+                        <figure class="py-4">
+                            <img src="./img/icon-1.svg" alt="" class="rounded-circle border w-25 h-50">
+                            <figcaption class="pt-4 caption">
+                                <p class="w-75 mx-auto pt-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed eiusmod tempor</p>
+                            </figcaption>
+                        </figure>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4 text-center boxes">
+                        <h2 class="fs-5">Solar Panel Installation</h2>
+                        <figure class="py-4">
+                            <img src="./img/icon-2.svg" alt="" class="rounded-circle border w-25 h-50">
+                            <figcaption class="pt-4 caption">
+                                <p class="w-75 mx-auto">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed eiusmod tempor</p>
+                            </figcaption>
+                        </figure>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4 text-center boxes">
+                        <h2 class="fs-5">Solar Product Distribution</h2>
+                        <figure class="py-4">
+                            <img src="./img/icon-3.svg" alt="" class="rounded-circle border w-25 h-50">
+                            <figcaption class="pt-4 caption">
+                                <p class="w-75 mx-auto">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed eiusmod tempor</p>
+                            </figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main section 2 -->
+
+        <section class="container-fluid p-0 m-0">
+            <div class="container" id="aboutUs">
+                <div class="row">
+                    <div class="col-12 col-lg-6">
+                        <h4 class="text-warning fs-5 text-uppercase">About Us</h4>
+                        <h2 class="fs-1 pt-3 pb-2">Choose Solar Electricity As a Source Of Clean Energy.</h2>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit</p>
+                        <p class="pb-3">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit</p>
+
+                        <div class="row">
+                            <div class="col-6 col-lg-6 align-content-center">
+                                <div>
+                                    <i class="bi bi-telephone-fill fs-2 text-success bg-secondary-subtle px-4 py-3 rounded-3"></i>
+                                </div>
+                            </div>
+                            <div class="col-6 col-lg-6" id="about-contact">
+                                <h3 class="fs-5">Have Questions? Call Us:</h3>
+                                <a href="" class="fs-5 text-success text-decoration-underline ">+707 355-633-755</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+
+                    <div class="col-12 col-lg-6 pt-sm-3">
+                        <div>
+                            <img src="./img/about.jpg" alt="" class="rounded-3 text-center">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main section 3 -->
+
+        <section class="container-fluid py-5 p-0 m-0">
+            <div class="quations">
+                <div class="container">
+                    <div class="quations-content text-light text-center">
+                        <h2>Have Questions? Contact us Today!</h2>
+                        <h4>For A Free Consultation Call Today +707 555-321</h4>
+                        <div class="pt-3">
+                            <a href="" class="btn btn-lg btn-light fs-6 border-0 button">Contact Us Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+ 
+        <!-- Main section 4 -->
+
+        <section class="container-fluid p-0 m-0">
+            <div class="container">
+                <div class="text-center py-5">
+                    <h4 class="text-warning fs-5">What Our Client Say</h4>
+                    <h2>Resent Feedback</h2>
+                </div>
+
+                <div class="container">
+                    <div class="row">
+                        <div class="col-12 col-md-12 col-lg-6 border m-lg-5 p-3" style="width: 550px;">
+                            <div class="row">
+                                <div class="col-3 col-lg-3">
+                                    <img src="./img/testimonial-2.jpg" alt="" class="rounded-circle">
+                                </div>
+                                <div class="col-3 col-lg-3">
+                                    <h3 class="fs-6 pt-lg-3">Rose Hopkins</h3>
+                                    <span class="founder">Founder of Apple</span>
+                                    <div class="start-icon pt-2">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                    </div>
+                                </div>
+                                <div class="col-3 col-lg-3">
+                                    
+                                </div>
+                                <div class="col-3  col-lg-3">
+                                    <img src="./img/quote-2.svg" class="quote" alt="">
+                                </div>
+                                <div class="row">
+                                    <div class="col-12">
+                                        <p class="py-4 px-3">Lorem ipsum dolor sit amet, consectetur adipiscing elit, eiusmod tempor incididunt ut labore et dolore magna aliqua.Lorem ipsum dolor sit amet, consectetur adipiscing elit, eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 d-md-none d-lg-block col-lg-6  border m-lg-5 p-3" style="width: 550px;">
+                            <div class="row">
+                                <div class="col-3 col-lg-3">
+                                    <img src="./img/testimonial-3.jpg" alt="" class="rounded-circle">
+                                </div>
+                                <div class="col-3 col-lg-3">
+                                    <h3 class="fs-6 pt-lg-3">Oliver Erickson </h3>
+                                    <span class="founder">Founder of Apple</span>
+                                    <div class="start-icon pt-lg-2">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                    </div>
+                                </div>
+                                <div class="col-3 col-lg-3">
+                                    
+                                </div>
+                                <div class="col-3 col-lg-3">
+                                    <img src="./img/quote-1.svg" class="quote" alt="">
+                                </div>
+                                <div class="row">
+                                    <div class="col-12">
+                                        <p class="py-4 px-3">Lorem ipsum dolor sit amet, consectetur adipiscing elit, eiusmod tempor incididunt ut labore et dolore magna aliqua.Lorem ipsum dolor sit amet, consectetur adipiscing elit, eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!--Footer section -->
+
+    <footer class="pt-5">
+        <section class="py-5 p-0 m-0" id="footer-section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div>
+                            <a href="">
+                                <img src="./img/white-logo.png" alt="" class="w-50">
+                            </a>
+                        </div>
+                        <div class="list mt-4">
+                            <div class="f-about">
+                                <p class="text-light">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt labore et dolore magna aliqua</p>
+                            </div>
+                            <div class="f-icon pt-3">
+                                <i class="bi bi-facebook fs- text-white border rounded-circle p-2 m-2 ms-0"></i>
+                                <i class="bi bi-twitter fs- text-white border rounded-circle p-2 m-2"></i>
+                                <i class="bi bi-linkedin fs- text-white border rounded-circle p-2 m-2"></i>
+                                <i class="bi bi-youtube fs- text-white border rounded-circle p-2 m-2"></i>
+                            </div>
+                        </div>  
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-3 text-light pt-3">
+                        <h5 class="fs-5 f-heading">Contact Info</h5>
+                        <div class="list mt-4">
+                            <ul>
+                                <li class="mb-3">
+                                    <i class="bi bi-geo-alt-fill text-success"></i>
+                                    770 East Linden Street New York
+                                </li>
+                                <li class="mb-3">
+                                    <i class="bi bi-phone text-success"></i>
+                                    <a href="" class="text-light">+707 355-633-755</a>
+                                </li>
+                                <li class="mb-3">
+                                    <i class="fa-solid fa-envelope text-success"></i>
+                                    <a href="" class="text-light">contact-info@example.com</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-3 text-light">
+                        <h5 class="fs-5 f-heading pt-md-3">Company</h5>
+                        <div class="list mt-4">
+                            <ul>
+                                <li class="mb-3"><a href="" class="text-light">About Us</a></li>
+                                <li class="mb-3"><a href="" class="text-light">Residential</a></li>
+                                <li class="mb-3"><a href="" class="text-light">Commercial</a></li>
+                                <li class="mb-3"><a href="" class="text-light">Case Studies</a></li>
+                                <li class="mb-3"><a href="" class="text-light">Contact Us</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-3 text-light">
+                        <h5 class="fs-5">Subscribe Newsletter</h5>
+                        <div class="list mt-4">
+                            <input type="email" placeholder="Enter Your Email" class="form-control-lg mb-3">
+                            <div class="subs-btn">
+                                <button type="submit" class="btn btn-lg btn-success fs-6" id="subs-btn">Subscribe Now</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+    </footer>
+
+      
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
